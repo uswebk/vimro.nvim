@@ -1,0 +1,54 @@
+{
+  "id": "data-021",
+  "category": "data",
+  "difficulty": 2,
+  "start": [
+    "alice",
+    "bob",
+    "carol"
+  ],
+  "goal": [
+    "alice,",
+    "bob,",
+    "carol,"
+  ],
+  "solutions": [
+    {
+      "keys": ":%s/$/,/<CR>",
+      "optimal": true
+    },
+    {
+      "keys": ":%normal! A,<CR>"
+    }
+  ],
+  "tags": [
+    ":s",
+    ":normal",
+    "substitute",
+    "csv"
+  ],
+  "i18n": {
+    "ja": {
+      "title": "全行の末尾にカンマを付ける",
+      "description": "3 行すべての行末にカンマを追加してください",
+      "hints": [
+        "行末そのものにマッチさせれば、1 回の置換で全行に追記できる"
+      ],
+      "notes": [
+        ":%s/$/,/ は各行の行末にマッチして、そこにカンマを挿入する",
+        ":%normal! A, は各行で追記モードに入りカンマを打つ。<CR> でコマンドを終えると挿入も確定する"
+      ]
+    },
+    "en": {
+      "title": "Append a comma to every line",
+      "description": "Add a trailing comma to all three lines",
+      "hints": [
+        "Matching the end of the line lets a single substitution append to every line"
+      ],
+      "notes": [
+        ":%s/$/,/ matches the end of each line and inserts a comma there",
+        ":%normal! A, appends a comma on each line; ending the command with <CR> also ends the insert"
+      ]
+    }
+  }
+}

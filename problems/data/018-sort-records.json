@@ -1,0 +1,53 @@
+{
+  "id": "data-018",
+  "category": "data",
+  "difficulty": 2,
+  "start": [
+    "banana,3",
+    "apple,5",
+    "cherry,2"
+  ],
+  "goal": [
+    "apple,5",
+    "banana,3",
+    "cherry,2"
+  ],
+  "solutions": [
+    {
+      "keys": ":sort<CR>",
+      "optimal": true
+    },
+    {
+      "keys": ":1,3sort<CR>"
+    }
+  ],
+  "tags": [
+    ":sort",
+    "sort",
+    "csv"
+  ],
+  "i18n": {
+    "ja": {
+      "title": "レコードを名前順に並べ替える",
+      "description": "3 行を先頭の名前の昇順に並べ替えてください",
+      "hints": [
+        "並べ替え専用の Ex コマンドがある"
+      ],
+      "notes": [
+        ":sort は範囲を省略するとバッファ全体を辞書順に並べ替える",
+        ":1,3sort は 1〜3 行目を明示して並べ替える。範囲指定が必要なときの書き方"
+      ]
+    },
+    "en": {
+      "title": "Sort the records by name",
+      "description": "Reorder the three lines alphabetically by the leading name",
+      "hints": [
+        "There is an Ex command dedicated to sorting"
+      ],
+      "notes": [
+        ":sort with no range sorts the whole buffer lexicographically",
+        ":1,3sort sorts lines 1 through 3 explicitly, the form to use when you need a range"
+      ]
+    }
+  }
+}
