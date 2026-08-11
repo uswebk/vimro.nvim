@@ -1,0 +1,49 @@
+{
+  "id": "data-020",
+  "category": "data",
+  "difficulty": 2,
+  "start": [
+    "ERROR retry count=9"
+  ],
+  "goal": [
+    "ERROR retry count=10"
+  ],
+  "solutions": [
+    {
+      "keys": "<C-a>",
+      "optimal": true
+    },
+    {
+      "keys": "$<C-a>"
+    }
+  ],
+  "tags": [
+    "<C-a>",
+    "increment",
+    "log"
+  ],
+  "i18n": {
+    "ja": {
+      "title": "カウントを 1 増やす",
+      "description": "行末のカウントを 9 から 10 に増やしてください",
+      "hints": [
+        "数字を書き換えなくても、その場で増やせるコマンドがある"
+      ],
+      "notes": [
+        "<C-a> はカーソル位置以降で最初に見つかった数値を 1 増やす。行頭からでもそのまま効く",
+        "$ で数値の上に移動してから <C-a> で増やす。狙う数値が複数あるときはこの形が確実"
+      ]
+    },
+    "en": {
+      "title": "Increment the count",
+      "description": "Raise the count at the end of the line from 9 to 10",
+      "hints": [
+        "You can bump a number in place instead of retyping it"
+      ],
+      "notes": [
+        "<C-a> increments the first number at or after the cursor, so it works straight from the start of the line",
+        "$ moves onto the number first, then <C-a> increments it — the reliable form when a line holds several numbers"
+      ]
+    }
+  }
+}

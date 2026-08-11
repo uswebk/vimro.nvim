@@ -1,0 +1,54 @@
+{
+  "id": "data-019",
+  "category": "data",
+  "difficulty": 3,
+  "start": [
+    "alice,30",
+    "bob,25",
+    "carol,41"
+  ],
+  "goal": [
+    "30,alice",
+    "25,bob",
+    "41,carol"
+  ],
+  "solutions": [
+    {
+      "keys": ":%s/\\(.*\\),\\(.*\\)/\\2,\\1/<CR>",
+      "optimal": true
+    },
+    {
+      "keys": ":%s/\\v(\\w+),(\\w+)/\\2,\\1/<CR>"
+    }
+  ],
+  "tags": [
+    ":s",
+    "substitute",
+    "regex",
+    "csv"
+  ],
+  "i18n": {
+    "ja": {
+      "title": "2 つの列を入れ替える",
+      "description": "各行の名前と数値の並びを入れ替えて「数値,名前」にしてください",
+      "hints": [
+        "置換でカンマの前後をそれぞれ取り込んでおくと、置換後に順番を入れ替えられる"
+      ],
+      "notes": [
+        "\\(...\\) で囲んだ 2 か所を \\1 \\2 で参照し、順番を逆にして書き戻す",
+        "\\v を付けると括弧のエスケープが不要になる。\\w+ で各列を取り込んで入れ替える"
+      ]
+    },
+    "en": {
+      "title": "Swap the two columns",
+      "description": "Reverse the name and number on each line so it reads number,name",
+      "hints": [
+        "Capture what is on each side of the comma, then write the captures back in the other order"
+      ],
+      "notes": [
+        "The two \\(...\\) groups are referenced as \\1 and \\2 and written back reversed",
+        "With \\v the parentheses need no escaping; \\w+ captures each column before swapping them"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "data-017",
+  "category": "data",
+  "difficulty": 3,
+  "start": [
+    "alice,30",
+    "bob,25",
+    "carol,41"
+  ],
+  "goal": [
+    "#alice,30",
+    "#bob,25",
+    "#carol,41"
+  ],
+  "solutions": [
+    {
+      "keys": "<C-v>jjI#<Esc>",
+      "optimal": true
+    },
+    {
+      "keys": ":%s/^/#/<CR>"
+    }
+  ],
+  "tags": [
+    "<C-v>",
+    "visual-block",
+    "insert",
+    "csv"
+  ],
+  "i18n": {
+    "ja": {
+      "title": "全行の先頭に # を付ける",
+      "description": "3 行すべての行頭に # を挿入してください",
+      "hints": [
+        "矩形選択したまま挿入すると、選択した全行に同じ文字が入る"
+      ],
+      "notes": [
+        "<C-v>jj で 3 行分の矩形を選び、I で先頭に挿入して <Esc> で全行に反映する",
+        ":%s/^/#/ は各行の行頭にマッチさせて # を挿入する"
+      ]
+    },
+    "en": {
+      "title": "Prefix every line with #",
+      "description": "Insert a # at the beginning of all three lines",
+      "hints": [
+        "Inserting from a blockwise selection applies the same text to every selected line"
+      ],
+      "notes": [
+        "<C-v>jj selects a block spanning three lines, I inserts at the start, and <Esc> applies it to every line",
+        ":%s/^/#/ matches the start of each line and inserts a #"
+      ]
+    }
+  }
+}
